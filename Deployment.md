@@ -7,8 +7,7 @@ Observatory is deployed on Digital Ocean. We currently have two servers running,
 Updating the site takes two steps:
 
 1. Pull the latest code with `git pull` (or check out a commit or branch of your choice)
-2. Run `ansible-playbook ./Observatory3/deploy/deploy.yml`
-
+2. Run `ansible-playbook ./Observatory3/deploy/deploy.yml -vvv -e "domain_name='rcos.io' variable_host='rcos'"` 
 
 # Staging
 
@@ -40,5 +39,7 @@ After setting following the generic configuration direction (Steps 1 & 2)
 12.34.56.78
 ```
 4. Now you can run the initializing Ansible script which will install everything the webserver needs like mongo, node, nginx and more.
+*  For staging:
 `ansible-playbook ./Observatory3/deploy/initialize.yml --extra-vars="variable_host='staging-rcos' domain='DOMAIN.rcos.io'"`
+*  For production: `ansible-playbook ./Observatory3deploy/initialize.yml -vvv -e "domain_name='rcos.io'"`
 5. The web server should now be configured and you can follow the deploy directions, just make sure to keep the `variable_host='staging-rcos'` in the extra-vars or you will over write production.
