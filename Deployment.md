@@ -1,6 +1,8 @@
 # Overview
 
-Observatory is deployed on Digital Ocean. We currently have two servers running, a jumpbox and the web server handling requests. All access and controls should be done from the jumpbox. The jumpbox has privileges to talk to the server and is configured to manage deployments. 
+Observatory is deployed on Digital Ocean. We currently have two servers running, a jumpbox and the web server handling requests. All access and controls should be done from the jumpbox. The jumpbox has privileges to talk to the server and is configured to manage deployments. You can ask someone with existing SSH access to get your public key on the Jumpbox. People with access:
+- Aaron
+- Kiana
 
 # Updating Observatory
 
