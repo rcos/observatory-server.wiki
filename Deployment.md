@@ -3,13 +3,15 @@
 Observatory is deployed on Digital Ocean. We currently have two servers running, a jumpbox and the web server handling requests. All access and controls should be done from the jumpbox. The jumpbox has privileges to talk to the server and is configured to manage deployments. You can ask someone with existing SSH access to get your public key on the Jumpbox. People with access:
 - Aaron
 - Kiana
+- Wes
+- Alexander
 
 # Updating Observatory
 
 Updating the site takes two steps:
 
 1. Pull the latest code with `git pull` (or check out a commit or branch of your choice)
-2. Run `ansible-playbook ./Observatory3/deploy/deploy.yml -vvv -e "domain_name='rcos.io' variable_host='rcos'"` 
+2. Run `ansible-playbook ./Observatory3/deploy/deploy.yml -vvv` 
 
 # Staging
 
