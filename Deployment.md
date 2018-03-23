@@ -11,7 +11,7 @@ Observatory is deployed on Digital Ocean. We currently have two servers running,
 Updating the site takes two steps:
 
 1. Pull the latest code with `git pull` (or check out a commit or branch of your choice)
-2. Run `ansible-playbook ./Observatory3/deploy/deploy.yml -vvv` 
+2. Run `ansible-playbook ./Observatory3/deploy/deploy.yml -vv` 
 
 # Staging
 
